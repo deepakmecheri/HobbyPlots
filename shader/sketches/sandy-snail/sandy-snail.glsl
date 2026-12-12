@@ -1,5 +1,5 @@
 #define PI 3.14159265359
-#include 'shader/lygia/math/rotate2d.glsl'
+#include '../../lib/lygia/math/rotate2d.glsl'
 #iUniform float rings = 25.0 in { 1.0, 100.0 }
 
 vec2 origin = vec2(0.0, 0.0);
