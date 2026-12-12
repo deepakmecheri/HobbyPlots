@@ -1,0 +1,11 @@
+{
+    "shader-toy.webglVersion": "Default",
+    "shader-toy.recordTargetFramerate": 60,
+    "shader-toy.recordOfflineFormat": "png",
+    "shader-toy.recordOffline": true,
+    "shader-toy.recordMaxDuration": 2,
+    "shader-toy.forceAspectRatio": [
+        1,
+        1
+    ]
+}
